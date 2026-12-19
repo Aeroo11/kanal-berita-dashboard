@@ -10,43 +10,43 @@ INFO    httpx                        HTTP Request: GET https://www.antaranews.co
 INFO    httpx                        HTTP Request: GET https://www.antaranews.com/rss/humaniora.xml "HTTP/1.1 200 OK"
 INFO    httpx                        HTTP Request: GET https://www.antaranews.com/rss/lifestyle.xml "HTTP/1.1 200 OK"
 INFO    httpx                        HTTP Request: GET https://www.cnnindonesia.com/nasional/rss "HTTP/1.1 200 OK"
-INFO    kanal.ingest.land            cnn:nasional: landed 47 new (53 dup) → cnn-nasional-145916.jsonl
+INFO    kanal.ingest.land            cnn:nasional: landed 26 new (74 dup) → cnn-nasional-140041.jsonl
 INFO    httpx                        HTTP Request: GET https://www.cnnindonesia.com/ekonomi/rss "HTTP/1.1 200 OK"
-INFO    kanal.ingest.land            cnn:ekonomi: landed 28 new (72 dup) → cnn-ekonomi-145917.jsonl
+INFO    kanal.ingest.land            cnn:ekonomi: landed 11 new (89 dup) → cnn-ekonomi-140042.jsonl
 INFO    httpx                        HTTP Request: GET https://www.cnnindonesia.com/olahraga/rss "HTTP/1.1 200 OK"
-INFO    kanal.ingest.land            cnn:olahraga: landed 23 new (77 dup) → cnn-olahraga-145918.jsonl
+INFO    kanal.ingest.land            cnn:olahraga: landed 12 new (88 dup) → cnn-olahraga-140043.jsonl
 INFO    httpx                        HTTP Request: GET https://www.cnnindonesia.com/teknologi/rss "HTTP/1.1 200 OK"
-INFO    kanal.ingest.land            cnn:teknologi: landed 5 new (95 dup) → cnn-teknologi-145920.jsonl
+INFO    kanal.ingest.land            cnn:teknologi: landed 2 new (98 dup) → cnn-teknologi-140045.jsonl
 INFO    httpx                        HTTP Request: GET https://www.cnnindonesia.com/hiburan/rss "HTTP/1.1 200 OK"
-INFO    kanal.ingest.land            cnn:hiburan: landed 11 new (89 dup) → cnn-hiburan-145921.jsonl
+INFO    kanal.ingest.land            cnn:hiburan: landed 9 new (91 dup) → cnn-hiburan-140046.jsonl
 INFO    httpx                        HTTP Request: GET https://www.cnnindonesia.com/internasional/rss "HTTP/1.1 200 OK"
-INFO    kanal.ingest.land            cnn:internasional: landed 16 new (84 dup) → cnn-internasional-145923.jsonl
+INFO    kanal.ingest.land            cnn:internasional: landed 1 new (99 dup) → cnn-internasional-140047.jsonl
 INFO    httpx                        HTTP Request: GET https://www.cnnindonesia.com/gaya-hidup/rss "HTTP/1.1 200 OK"
-INFO    kanal.ingest.land            cnn:gaya-hidup: landed 12 new (88 dup) → cnn-gaya-hidup-145924.jsonl
+INFO    kanal.ingest.land            cnn:gaya-hidup: landed 8 new (92 dup) → cnn-gaya-hidup-140049.jsonl
 INFO    httpx                        HTTP Request: GET https://feed.liputan6.com/rss/bisnis "HTTP/1.1 200 OK"
-INFO    kanal.ingest.land            liputan6:bisnis: landed 50 new (0 dup) → liputan6-bisnis-145925.jsonl
+INFO    kanal.ingest.land            liputan6:bisnis: landed 11 new (39 dup) → liputan6-bisnis-140051.jsonl
 INFO    httpx                        HTTP Request: GET https://feed.liputan6.com/rss/bola "HTTP/1.1 200 OK"
-INFO    kanal.ingest.land            liputan6:bola: landed 29 new (21 dup) → liputan6-bola-145927.jsonl
+INFO    kanal.ingest.land            liputan6:bola: landed 11 new (39 dup) → liputan6-bola-140052.jsonl
 INFO    httpx                        HTTP Request: GET https://feed.liputan6.com/rss/tekno "HTTP/1.1 200 OK"
-INFO    kanal.ingest.land            liputan6:tekno: landed 8 new (42 dup) → liputan6-tekno-145928.jsonl
+INFO    kanal.ingest.land            liputan6:tekno: landed 2 new (48 dup) → liputan6-tekno-140053.jsonl
 INFO    httpx                        HTTP Request: GET https://feed.liputan6.com/rss/showbiz "HTTP/1.1 200 OK"
-INFO    kanal.ingest.land            liputan6:showbiz: landed 28 new (22 dup) → liputan6-showbiz-145929.jsonl
+INFO    kanal.ingest.land            liputan6:showbiz: landed 6 new (44 dup) → liputan6-showbiz-140054.jsonl
 INFO    httpx                        HTTP Request: GET https://feed.liputan6.com/rss/global "HTTP/1.1 200 OK"
-INFO    kanal.ingest.land            liputan6:global: landed 12 new (38 dup) → liputan6-global-145931.jsonl
+INFO    kanal.ingest.land            liputan6:global: landed 3 new (47 dup) → liputan6-global-140056.jsonl
 INFO    httpx                        HTTP Request: GET https://feed.liputan6.com/rss/health "HTTP/1.1 200 OK"
 INFO    httpx                        HTTP Request: GET https://feed.liputan6.com/rss/lifestyle "HTTP/1.1 200 OK"
-INFO    kanal.ingest.land            liputan6:lifestyle: landed 16 new (34 dup) → liputan6-lifestyle-145933.jsonl
+INFO    kanal.ingest.land            liputan6:lifestyle: landed 2 new (48 dup) → liputan6-lifestyle-140058.jsonl
 INFO    httpx                        HTTP Request: GET https://republika.co.id/rss/nasional "HTTP/1.1 200 OK"
 INFO    httpx                        HTTP Request: GET https://republika.co.id/rss/ekonomi "HTTP/1.1 200 OK"
-INFO    kanal.ingest.land            republika:ekonomi: landed 15 new (0 dup) → republika-ekonomi-145936.jsonl
+INFO    kanal.ingest.land            republika:ekonomi: landed 5 new (10 dup) → republika-ekonomi-140101.jsonl
 INFO    httpx                        HTTP Request: GET https://republika.co.id/rss/internasional "HTTP/1.1 200 OK"
-INFO    kanal.ingest.land            republika:internasional: landed 2 new (13 dup) → republika-internasional-145937.jsonl
-cycle 2026-11-03 14:59:02 UTC (35.0s)
-  landed 302 new, 993 already seen
+INFO    kanal.ingest.land            republika:internasional: landed 2 new (13 dup) → republika-internasional-140103.jsonl
+cycle 2026-12-19 14:00:28 UTC (34.6s)
+  landed 111 new, 1184 already seen
   feeds: ok=27
   per source:
       antara     10/10 feeds ok, 0 landed
-      cnn        7/7 feeds ok, 142 landed  (declared unreachable here)
-      liputan6   7/7 feeds ok, 143 landed
-      republika  3/3 feeds ok, 17 landed
+      cnn        7/7 feeds ok, 69 landed  (declared unreachable here)
+      liputan6   7/7 feeds ok, 35 landed
+      republika  3/3 feeds ok, 7 landed
   ~~ cnn answered despite being declared unreachable — the declaration is stale and can be removed
