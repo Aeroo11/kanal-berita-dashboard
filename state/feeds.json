@@ -1,52 +1,52 @@
 {
   "antara:dunia": {
     "breaker_open_until": 0.0,
-    "consecutive_failures": 1,
-    "etag": "W/\"6b2ae9ff-7587\"",
-    "last_modified": "Tue, 22 Dec 2026 21:22:07 GMT",
-    "last_success_ts": 1797974610.0316725
+    "consecutive_failures": 0,
+    "etag": "W/\"6b2b985c-7587\"",
+    "last_modified": "Wed, 23 Dec 2026 09:46:04 GMT",
+    "last_success_ts": 1798019271.5630279
   },
   "antara:ekonomi": {
     "breaker_open_until": 0.0,
-    "consecutive_failures": 1,
-    "etag": "W/\"6b2aea36-781b\"",
-    "last_modified": "Tue, 22 Dec 2026 21:23:02 GMT",
-    "last_success_ts": 1797974603.9995987
+    "consecutive_failures": 0,
+    "etag": "W/\"6b2b9896-781b\"",
+    "last_modified": "Wed, 23 Dec 2026 09:47:02 GMT",
+    "last_success_ts": 1798019265.3140314
   },
   "antara:hiburan": {
     "breaker_open_until": 0.0,
-    "consecutive_failures": 1,
-    "etag": "W/\"6b2aea3b-7271\"",
-    "last_modified": "Tue, 22 Dec 2026 21:23:07 GMT",
-    "last_success_ts": 1797974608.8256128
+    "consecutive_failures": 0,
+    "etag": "W/\"6b2b989a-7271\"",
+    "last_modified": "Wed, 23 Dec 2026 09:47:06 GMT",
+    "last_success_ts": 1798019270.3135674
   },
   "antara:hukum": {
     "breaker_open_until": 0.0,
-    "consecutive_failures": 1,
-    "etag": "W/\"6b2ae9f9-79a2\"",
-    "last_modified": "Tue, 22 Dec 2026 21:22:01 GMT",
-    "last_success_ts": 1797974602.7939343
+    "consecutive_failures": 0,
+    "etag": "W/\"6b2b9859-79a2\"",
+    "last_modified": "Wed, 23 Dec 2026 09:46:01 GMT",
+    "last_success_ts": 1798019264.0647693
   },
   "antara:humaniora": {
     "breaker_open_until": 0.0,
-    "consecutive_failures": 1,
-    "etag": "W/\"6b2aea3a-7832\"",
-    "last_modified": "Tue, 22 Dec 2026 21:23:06 GMT",
-    "last_success_ts": 1797974611.2384617
+    "consecutive_failures": 0,
+    "etag": "W/\"6b2b9899-7832\"",
+    "last_modified": "Wed, 23 Dec 2026 09:47:05 GMT",
+    "last_success_ts": 1798019272.8125234
   },
   "antara:lifestyle": {
     "breaker_open_until": 0.0,
-    "consecutive_failures": 1,
-    "etag": "W/\"6b2aea3a-7287\"",
-    "last_modified": "Tue, 22 Dec 2026 21:23:06 GMT",
-    "last_success_ts": 1797974612.446197
+    "consecutive_failures": 0,
+    "etag": "W/\"6b2b9899-72af\"",
+    "last_modified": "Wed, 23 Dec 2026 09:47:05 GMT",
+    "last_success_ts": 1798019274.0628142
   },
   "antara:metro": {
     "breaker_open_until": 0.0,
-    "consecutive_failures": 1,
-    "etag": "W/\"6b2ae9fd-7967\"",
-    "last_modified": "Tue, 22 Dec 2026 21:22:05 GMT",
-    "last_success_ts": 1797974605.2054713
+    "consecutive_failures": 0,
+    "etag": "W/\"6b2b9898-7967\"",
+    "last_modified": "Wed, 23 Dec 2026 09:47:04 GMT",
+    "last_success_ts": 1798019266.5640514
   },
   "antara:olahraga": {
     "breaker_open_until": 0.0,
@@ -57,142 +57,142 @@
   },
   "antara:politik": {
     "breaker_open_until": 0.0,
-    "consecutive_failures": 1,
-    "etag": "W/\"6b2aea35-7aad\"",
-    "last_modified": "Tue, 22 Dec 2026 21:23:01 GMT",
-    "last_success_ts": 1797974601.572945
+    "consecutive_failures": 0,
+    "etag": "W/\"6b2b9895-7aad\"",
+    "last_modified": "Wed, 23 Dec 2026 09:47:01 GMT",
+    "last_success_ts": 1798019262.7127295
   },
   "antara:sepakbola": {
     "breaker_open_until": 0.0,
-    "consecutive_failures": 1,
-    "etag": "W/\"6b2aea38-82ae\"",
-    "last_modified": "Tue, 22 Dec 2026 21:23:04 GMT",
-    "last_success_ts": 1797974606.4126797
+    "consecutive_failures": 0,
+    "etag": "W/\"6b2b9898-82ae\"",
+    "last_modified": "Wed, 23 Dec 2026 09:47:04 GMT",
+    "last_success_ts": 1798019267.8149002
   },
   "antara:tekno": {
     "breaker_open_until": 0.0,
-    "consecutive_failures": 1,
-    "etag": "W/\"6b2aea3a-73c1\"",
-    "last_modified": "Tue, 22 Dec 2026 21:23:06 GMT",
-    "last_success_ts": 1797974607.618805
+    "consecutive_failures": 0,
+    "etag": "W/\"6b2b9899-73c1\"",
+    "last_modified": "Wed, 23 Dec 2026 09:47:05 GMT",
+    "last_success_ts": 1798019269.0642557
   },
   "cnn:ekonomi": {
     "breaker_open_until": 0.0,
     "consecutive_failures": 0,
     "etag": null,
-    "last_modified": "Wed, 23 Dec 2026 02:20:27 GMT",
-    "last_success_ts": 1797992427.2218957
+    "last_modified": "Wed, 23 Dec 2026 09:47:56 GMT",
+    "last_success_ts": 1798019276.4944718
   },
   "cnn:gaya-hidup": {
     "breaker_open_until": 0.0,
     "consecutive_failures": 0,
     "etag": null,
-    "last_modified": "Wed, 23 Dec 2026 02:20:33 GMT",
-    "last_success_ts": 1797992433.5754209
+    "last_modified": "Wed, 23 Dec 2026 09:47:59 GMT",
+    "last_success_ts": 1798019282.3369431
   },
   "cnn:hiburan": {
     "breaker_open_until": 0.0,
     "consecutive_failures": 0,
     "etag": null,
-    "last_modified": "Wed, 23 Dec 2026 02:20:31 GMT",
-    "last_success_ts": 1797992431.4504745
+    "last_modified": "Wed, 23 Dec 2026 09:48:00 GMT",
+    "last_success_ts": 1798019280.215148
   },
   "cnn:internasional": {
     "breaker_open_until": 0.0,
     "consecutive_failures": 0,
     "etag": null,
-    "last_modified": "Wed, 23 Dec 2026 02:20:32 GMT",
-    "last_success_ts": 1797992432.5099125
+    "last_modified": "Wed, 23 Dec 2026 09:47:54 GMT",
+    "last_success_ts": 1798019281.2802167
   },
   "cnn:nasional": {
     "breaker_open_until": 0.0,
     "consecutive_failures": 0,
     "etag": null,
-    "last_modified": "Wed, 23 Dec 2026 02:20:26 GMT",
-    "last_success_ts": 1797992426.108085
+    "last_modified": "Wed, 23 Dec 2026 09:47:48 GMT",
+    "last_success_ts": 1798019275.1517737
   },
   "cnn:olahraga": {
     "breaker_open_until": 0.0,
     "consecutive_failures": 0,
     "etag": null,
-    "last_modified": "Wed, 23 Dec 2026 02:20:20 GMT",
-    "last_success_ts": 1797992428.2762072
+    "last_modified": "Wed, 23 Dec 2026 09:47:57 GMT",
+    "last_success_ts": 1798019277.8244145
   },
   "cnn:teknologi": {
     "breaker_open_until": 0.0,
     "consecutive_failures": 0,
     "etag": null,
-    "last_modified": "Wed, 23 Dec 2026 02:20:30 GMT",
-    "last_success_ts": 1797992430.1038048
+    "last_modified": "Wed, 23 Dec 2026 09:47:56 GMT",
+    "last_success_ts": 1798019278.8807683
   },
   "liputan6:bisnis": {
     "breaker_open_until": 0.0,
     "consecutive_failures": 0,
     "etag": null,
     "last_modified": null,
-    "last_success_ts": 1797992434.9119856
+    "last_success_ts": 1798019283.7483075
   },
   "liputan6:bola": {
     "breaker_open_until": 0.0,
     "consecutive_failures": 0,
     "etag": null,
     "last_modified": null,
-    "last_success_ts": 1797992436.184235
+    "last_success_ts": 1798019285.0851555
   },
   "liputan6:global": {
     "breaker_open_until": 0.0,
     "consecutive_failures": 0,
     "etag": null,
     "last_modified": null,
-    "last_success_ts": 1797992439.9335206
+    "last_success_ts": 1798019289.0207672
   },
   "liputan6:health": {
     "breaker_open_until": 0.0,
     "consecutive_failures": 0,
     "etag": null,
     "last_modified": null,
-    "last_success_ts": 1797992441.1833758
+    "last_success_ts": 1798019290.3272758
   },
   "liputan6:lifestyle": {
     "breaker_open_until": 0.0,
     "consecutive_failures": 0,
     "etag": null,
     "last_modified": null,
-    "last_success_ts": 1797992442.444522
+    "last_success_ts": 1798019291.639443
   },
   "liputan6:showbiz": {
     "breaker_open_until": 0.0,
     "consecutive_failures": 0,
     "etag": null,
     "last_modified": null,
-    "last_success_ts": 1797992438.680713
+    "last_success_ts": 1798019287.7031631
   },
   "liputan6:tekno": {
     "breaker_open_until": 0.0,
     "consecutive_failures": 0,
     "etag": null,
     "last_modified": null,
-    "last_success_ts": 1797992437.435914
+    "last_success_ts": 1798019286.401186
   },
   "republika:ekonomi": {
     "breaker_open_until": 0.0,
     "consecutive_failures": 0,
     "etag": null,
     "last_modified": null,
-    "last_success_ts": 1797992445.368803
+    "last_success_ts": 1798019294.2856944
   },
   "republika:internasional": {
     "breaker_open_until": 0.0,
     "consecutive_failures": 0,
     "etag": null,
     "last_modified": null,
-    "last_success_ts": 1797992446.7249236
+    "last_success_ts": 1798019295.5610383
   },
   "republika:nasional": {
     "breaker_open_until": 0.0,
     "consecutive_failures": 0,
     "etag": null,
     "last_modified": null,
-    "last_success_ts": 1797992444.1149993
+    "last_success_ts": 1798019292.978665
   }
 }
