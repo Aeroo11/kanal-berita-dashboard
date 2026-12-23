@@ -1,0 +1,78 @@
+polling 27 feed(s)…
+WARNING kanal.ingest.fetch           antara:politik attempt 1: ConnectTimeout: timed out
+WARNING kanal.ingest.fetch           antara:politik attempt 2: ConnectTimeout: timed out
+WARNING kanal.ingest.fetch           antara:politik attempt 3: ConnectTimeout: timed out
+WARNING kanal.ingest.fetch           antara:hukum attempt 1: ConnectTimeout: timed out
+WARNING kanal.ingest.fetch           antara:hukum attempt 2: ConnectTimeout: timed out
+WARNING kanal.ingest.fetch           antara:hukum attempt 3: ConnectTimeout: timed out
+WARNING kanal.ingest.fetch           antara:ekonomi attempt 1: ConnectTimeout: timed out
+WARNING kanal.ingest.fetch           antara:ekonomi attempt 2: ConnectTimeout: timed out
+WARNING kanal.ingest.fetch           antara:ekonomi attempt 3: ConnectTimeout: timed out
+WARNING kanal.ingest.fetch           antara:metro attempt 1: ConnectTimeout: timed out
+WARNING kanal.ingest.fetch           antara:metro attempt 2: ConnectTimeout: timed out
+WARNING kanal.ingest.fetch           antara:metro attempt 3: ConnectTimeout: timed out
+WARNING kanal.ingest.fetch           antara:sepakbola attempt 1: ConnectTimeout: timed out
+WARNING kanal.ingest.fetch           antara:sepakbola attempt 2: ConnectTimeout: timed out
+WARNING kanal.ingest.fetch           antara:sepakbola attempt 3: ConnectTimeout: timed out
+WARNING kanal.ingest.fetch           antara:tekno attempt 1: ConnectTimeout: timed out
+WARNING kanal.ingest.fetch           antara:tekno attempt 2: ConnectTimeout: timed out
+WARNING kanal.ingest.fetch           antara:tekno attempt 3: ConnectTimeout: timed out
+WARNING kanal.ingest.fetch           antara:hiburan attempt 1: ConnectTimeout: timed out
+WARNING kanal.ingest.fetch           antara:hiburan attempt 2: ConnectTimeout: timed out
+WARNING kanal.ingest.fetch           antara:hiburan attempt 3: ConnectTimeout: timed out
+WARNING kanal.ingest.fetch           antara:dunia attempt 1: ConnectTimeout: timed out
+WARNING kanal.ingest.fetch           antara:dunia attempt 2: ConnectTimeout: timed out
+WARNING kanal.ingest.fetch           antara:dunia attempt 3: ConnectTimeout: timed out
+WARNING kanal.ingest.fetch           antara:humaniora attempt 1: ConnectTimeout: timed out
+WARNING kanal.ingest.fetch           antara:humaniora attempt 2: ConnectTimeout: timed out
+WARNING kanal.ingest.fetch           antara:humaniora attempt 3: ConnectTimeout: timed out
+WARNING kanal.ingest.fetch           antara:lifestyle attempt 1: ConnectTimeout: timed out
+WARNING kanal.ingest.fetch           antara:lifestyle attempt 2: ConnectTimeout: timed out
+WARNING kanal.ingest.fetch           antara:lifestyle attempt 3: ConnectTimeout: timed out
+INFO    httpx                        HTTP Request: GET https://www.cnnindonesia.com/nasional/rss "HTTP/1.1 200 OK"
+INFO    kanal.ingest.land            cnn:nasional: landed 6 new (94 dup) → cnn-nasional-022026.jsonl
+INFO    httpx                        HTTP Request: GET https://www.cnnindonesia.com/ekonomi/rss "HTTP/1.1 200 OK"
+INFO    kanal.ingest.land            cnn:ekonomi: landed 8 new (92 dup) → cnn-ekonomi-022027.jsonl
+INFO    httpx                        HTTP Request: GET https://www.cnnindonesia.com/olahraga/rss "HTTP/1.1 200 OK"
+INFO    kanal.ingest.land            cnn:olahraga: landed 9 new (91 dup) → cnn-olahraga-022028.jsonl
+INFO    httpx                        HTTP Request: GET https://www.cnnindonesia.com/teknologi/rss "HTTP/1.1 200 OK"
+INFO    kanal.ingest.land            cnn:teknologi: landed 10 new (90 dup) → cnn-teknologi-022030.jsonl
+INFO    httpx                        HTTP Request: GET https://www.cnnindonesia.com/hiburan/rss "HTTP/1.1 200 OK"
+INFO    kanal.ingest.land            cnn:hiburan: landed 23 new (77 dup) → cnn-hiburan-022031.jsonl
+INFO    httpx                        HTTP Request: GET https://www.cnnindonesia.com/internasional/rss "HTTP/1.1 200 OK"
+INFO    kanal.ingest.land            cnn:internasional: landed 11 new (89 dup) → cnn-internasional-022032.jsonl
+INFO    httpx                        HTTP Request: GET https://www.cnnindonesia.com/gaya-hidup/rss "HTTP/1.1 200 OK"
+INFO    kanal.ingest.land            cnn:gaya-hidup: landed 20 new (80 dup) → cnn-gaya-hidup-022033.jsonl
+INFO    httpx                        HTTP Request: GET https://feed.liputan6.com/rss/bisnis "HTTP/1.1 200 OK"
+INFO    kanal.ingest.land            liputan6:bisnis: landed 11 new (39 dup) → liputan6-bisnis-022034.jsonl
+INFO    httpx                        HTTP Request: GET https://feed.liputan6.com/rss/bola "HTTP/1.1 200 OK"
+INFO    kanal.ingest.land            liputan6:bola: landed 6 new (44 dup) → liputan6-bola-022036.jsonl
+INFO    httpx                        HTTP Request: GET https://feed.liputan6.com/rss/tekno "HTTP/1.1 200 OK"
+INFO    kanal.ingest.land            liputan6:tekno: landed 9 new (41 dup) → liputan6-tekno-022037.jsonl
+INFO    httpx                        HTTP Request: GET https://feed.liputan6.com/rss/showbiz "HTTP/1.1 200 OK"
+INFO    kanal.ingest.land            liputan6:showbiz: landed 3 new (47 dup) → liputan6-showbiz-022038.jsonl
+INFO    httpx                        HTTP Request: GET https://feed.liputan6.com/rss/global "HTTP/1.1 200 OK"
+INFO    kanal.ingest.land            liputan6:global: landed 3 new (47 dup) → liputan6-global-022039.jsonl
+INFO    httpx                        HTTP Request: GET https://feed.liputan6.com/rss/health "HTTP/1.1 200 OK"
+INFO    kanal.ingest.land            liputan6:health: landed 42 new (8 dup) → liputan6-health-022041.jsonl
+INFO    httpx                        HTTP Request: GET https://feed.liputan6.com/rss/lifestyle "HTTP/1.1 200 OK"
+INFO    kanal.ingest.land            liputan6:lifestyle: landed 5 new (45 dup) → liputan6-lifestyle-022042.jsonl
+INFO    httpx                        HTTP Request: GET https://republika.co.id/rss/nasional "HTTP/1.1 200 OK"
+INFO    kanal.ingest.land            republika:nasional: landed 4 new (11 dup) → republika-nasional-022044.jsonl
+INFO    httpx                        HTTP Request: GET https://republika.co.id/rss/ekonomi "HTTP/1.1 200 OK"
+INFO    kanal.ingest.land            republika:ekonomi: landed 3 new (12 dup) → republika-ekonomi-022045.jsonl
+INFO    httpx                        HTTP Request: GET https://republika.co.id/rss/internasional "HTTP/1.1 200 OK"
+INFO    kanal.ingest.land            republika:internasional: landed 2 new (13 dup) → republika-internasional-022046.jsonl
+cycle 2026-12-23 02:07:55 UTC (771.5s)
+  landed 175 new, 920 already seen
+  feeds: failed=10, ok=17
+  per source:
+    ! antara     0/10 feeds ok, 0 landed
+      cnn        7/7 feeds ok, 87 landed  (declared unreachable here)
+      liputan6   7/7 feeds ok, 79 landed
+      republika  3/3 feeds ok, 9 landed
+  failures:
+    failed: ConnectTimeout: timed out
+      affected: antara:politik, antara:hukum, antara:ekonomi, antara:metro (+6 more)
+  ~~ cnn answered despite being declared unreachable — the declaration is stale and can be removed
+  !! NO usable response from: antara — this hour is lost for those sources and cannot be backfilled
