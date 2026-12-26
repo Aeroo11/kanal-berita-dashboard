@@ -1,53 +1,60 @@
 polling 27 feed(s)…
 INFO    httpx                        HTTP Request: GET https://www.antaranews.com/rss/politik.xml "HTTP/1.1 200 OK"
+INFO    kanal.ingest.land            antara:politik: landed 3 new (17 dup) → antara-politik-053852.jsonl
 INFO    httpx                        HTTP Request: GET https://www.antaranews.com/rss/hukum.xml "HTTP/1.1 200 OK"
 INFO    httpx                        HTTP Request: GET https://www.antaranews.com/rss/ekonomi.xml "HTTP/1.1 200 OK"
+INFO    kanal.ingest.land            antara:ekonomi: landed 3 new (17 dup) → antara-ekonomi-053855.jsonl
 INFO    httpx                        HTTP Request: GET https://www.antaranews.com/rss/metro.xml "HTTP/1.1 200 OK"
+INFO    kanal.ingest.land            antara:metro: landed 2 new (18 dup) → antara-metro-053856.jsonl
 INFO    httpx                        HTTP Request: GET https://www.antaranews.com/rss/sepakbola.xml "HTTP/1.1 200 OK"
 INFO    httpx                        HTTP Request: GET https://www.antaranews.com/rss/tekno.xml "HTTP/1.1 200 OK"
-INFO    kanal.ingest.land            antara:tekno: landed 1 new (19 dup) → antara-tekno-083713.jsonl
+INFO    kanal.ingest.land            antara:tekno: landed 6 new (14 dup) → antara-tekno-053859.jsonl
 INFO    httpx                        HTTP Request: GET https://www.antaranews.com/rss/hiburan.xml "HTTP/1.1 200 OK"
+INFO    kanal.ingest.land            antara:hiburan: landed 1 new (19 dup) → antara-hiburan-053900.jsonl
 INFO    httpx                        HTTP Request: GET https://www.antaranews.com/rss/dunia.xml "HTTP/1.1 200 OK"
 INFO    httpx                        HTTP Request: GET https://www.antaranews.com/rss/humaniora.xml "HTTP/1.1 200 OK"
+INFO    kanal.ingest.land            antara:humaniora: landed 10 new (10 dup) → antara-humaniora-053902.jsonl
 INFO    httpx                        HTTP Request: GET https://www.antaranews.com/rss/lifestyle.xml "HTTP/1.1 200 OK"
-INFO    kanal.ingest.land            antara:lifestyle: landed 19 new (1 dup) → antara-lifestyle-083718.jsonl
+INFO    kanal.ingest.land            antara:lifestyle: landed 4 new (16 dup) → antara-lifestyle-053904.jsonl
 INFO    httpx                        HTTP Request: GET https://www.cnnindonesia.com/nasional/rss "HTTP/1.1 200 OK"
-INFO    kanal.ingest.land            cnn:nasional: landed 17 new (83 dup) → cnn-nasional-083719.jsonl
+INFO    kanal.ingest.land            cnn:nasional: landed 7 new (93 dup) → cnn-nasional-053905.jsonl
 INFO    httpx                        HTTP Request: GET https://www.cnnindonesia.com/ekonomi/rss "HTTP/1.1 200 OK"
-INFO    kanal.ingest.land            cnn:ekonomi: landed 17 new (83 dup) → cnn-ekonomi-083721.jsonl
+INFO    kanal.ingest.land            cnn:ekonomi: landed 21 new (79 dup) → cnn-ekonomi-053906.jsonl
 INFO    httpx                        HTTP Request: GET https://www.cnnindonesia.com/olahraga/rss "HTTP/1.1 200 OK"
-INFO    kanal.ingest.land            cnn:olahraga: landed 24 new (76 dup) → cnn-olahraga-083722.jsonl
+INFO    kanal.ingest.land            cnn:olahraga: landed 10 new (90 dup) → cnn-olahraga-053907.jsonl
 INFO    httpx                        HTTP Request: GET https://www.cnnindonesia.com/teknologi/rss "HTTP/1.1 200 OK"
-INFO    kanal.ingest.land            cnn:teknologi: landed 4 new (96 dup) → cnn-teknologi-083723.jsonl
+INFO    kanal.ingest.land            cnn:teknologi: landed 34 new (66 dup) → cnn-teknologi-053908.jsonl
 INFO    httpx                        HTTP Request: GET https://www.cnnindonesia.com/hiburan/rss "HTTP/1.1 200 OK"
-INFO    kanal.ingest.land            cnn:hiburan: landed 3 new (97 dup) → cnn-hiburan-083724.jsonl
+INFO    kanal.ingest.land            cnn:hiburan: landed 17 new (83 dup) → cnn-hiburan-053910.jsonl
 INFO    httpx                        HTTP Request: GET https://www.cnnindonesia.com/internasional/rss "HTTP/1.1 200 OK"
-INFO    kanal.ingest.land            cnn:internasional: landed 8 new (92 dup) → cnn-internasional-083725.jsonl
+INFO    kanal.ingest.land            cnn:internasional: landed 23 new (77 dup) → cnn-internasional-053912.jsonl
 INFO    httpx                        HTTP Request: GET https://www.cnnindonesia.com/gaya-hidup/rss "HTTP/1.1 200 OK"
-INFO    kanal.ingest.land            cnn:gaya-hidup: landed 5 new (95 dup) → cnn-gaya-hidup-083727.jsonl
+INFO    kanal.ingest.land            cnn:gaya-hidup: landed 26 new (74 dup) → cnn-gaya-hidup-053913.jsonl
 INFO    httpx                        HTTP Request: GET https://feed.liputan6.com/rss/bisnis "HTTP/1.1 200 OK"
-INFO    kanal.ingest.land            liputan6:bisnis: landed 16 new (34 dup) → liputan6-bisnis-083729.jsonl
+INFO    kanal.ingest.land            liputan6:bisnis: landed 11 new (39 dup) → liputan6-bisnis-053914.jsonl
 INFO    httpx                        HTTP Request: GET https://feed.liputan6.com/rss/bola "HTTP/1.1 200 OK"
-INFO    kanal.ingest.land            liputan6:bola: landed 10 new (40 dup) → liputan6-bola-083730.jsonl
+INFO    kanal.ingest.land            liputan6:bola: landed 5 new (45 dup) → liputan6-bola-053915.jsonl
 INFO    httpx                        HTTP Request: GET https://feed.liputan6.com/rss/tekno "HTTP/1.1 200 OK"
-INFO    kanal.ingest.land            liputan6:tekno: landed 3 new (47 dup) → liputan6-tekno-083731.jsonl
+INFO    kanal.ingest.land            liputan6:tekno: landed 15 new (35 dup) → liputan6-tekno-053917.jsonl
 INFO    httpx                        HTTP Request: GET https://feed.liputan6.com/rss/showbiz "HTTP/1.1 200 OK"
-INFO    kanal.ingest.land            liputan6:showbiz: landed 13 new (37 dup) → liputan6-showbiz-083733.jsonl
+INFO    kanal.ingest.land            liputan6:showbiz: landed 8 new (42 dup) → liputan6-showbiz-053918.jsonl
 INFO    httpx                        HTTP Request: GET https://feed.liputan6.com/rss/global "HTTP/1.1 200 OK"
+INFO    kanal.ingest.land            liputan6:global: landed 15 new (35 dup) → liputan6-global-053919.jsonl
 INFO    httpx                        HTTP Request: GET https://feed.liputan6.com/rss/health "HTTP/1.1 200 OK"
+INFO    kanal.ingest.land            liputan6:health: landed 4 new (46 dup) → liputan6-health-053920.jsonl
 INFO    httpx                        HTTP Request: GET https://feed.liputan6.com/rss/lifestyle "HTTP/1.1 200 OK"
-INFO    kanal.ingest.land            liputan6:lifestyle: landed 7 new (43 dup) → liputan6-lifestyle-083737.jsonl
+INFO    kanal.ingest.land            liputan6:lifestyle: landed 3 new (47 dup) → liputan6-lifestyle-053922.jsonl
 INFO    httpx                        HTTP Request: GET https://republika.co.id/rss/nasional "HTTP/1.1 200 OK"
 INFO    httpx                        HTTP Request: GET https://republika.co.id/rss/ekonomi "HTTP/1.1 200 OK"
-INFO    kanal.ingest.land            republika:ekonomi: landed 12 new (3 dup) → republika-ekonomi-083740.jsonl
+INFO    kanal.ingest.land            republika:ekonomi: landed 2 new (13 dup) → republika-ekonomi-053925.jsonl
 INFO    httpx                        HTTP Request: GET https://republika.co.id/rss/internasional "HTTP/1.1 200 OK"
-INFO    kanal.ingest.land            republika:internasional: landed 5 new (10 dup) → republika-internasional-083741.jsonl
-cycle 2026-11-29 08:37:06 UTC (35.4s)
-  landed 164 new, 1131 already seen
+INFO    kanal.ingest.land            republika:internasional: landed 2 new (13 dup) → republika-internasional-053926.jsonl
+cycle 2026-12-26 05:38:52 UTC (34.2s)
+  landed 232 new, 1063 already seen
   feeds: ok=27
   per source:
-      antara     10/10 feeds ok, 20 landed
-      cnn        7/7 feeds ok, 78 landed  (declared unreachable here)
-      liputan6   7/7 feeds ok, 49 landed
-      republika  3/3 feeds ok, 17 landed
+      antara     10/10 feeds ok, 29 landed
+      cnn        7/7 feeds ok, 138 landed  (declared unreachable here)
+      liputan6   7/7 feeds ok, 61 landed
+      republika  3/3 feeds ok, 4 landed
   ~~ cnn answered despite being declared unreachable — the declaration is stale and can be removed
